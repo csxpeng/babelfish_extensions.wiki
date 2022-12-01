@@ -1,6 +1,6 @@
 # Overview
 * Owner(s): Di, Rob, Shaohua, Rui
-* Manager(s): Suprio, Xiang
+* Approver(s): Suprio, Xiang
 * Concept Review
     * Date:
     * Attendees:
